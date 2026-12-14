@@ -1,0 +1,1 @@
+![alt text](docs/tests-passed.png)
